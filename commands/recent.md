@@ -1,6 +1,6 @@
 ---
 description: Show recent memories and activity timeline
-argument-hint: [count]
+argument-hint: "[count]"
 allowed-tools: Bash
 ---
 
